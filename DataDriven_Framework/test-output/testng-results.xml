@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[No of rows are ::6]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002881 Supplier-00000002881]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002882 Supplier-00000002882]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002883 Supplier-00000002883]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002884 Supplier-00000002884]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002885 Supplier-00000002885]]>
+    </line>
+    <line>
+      <![CDATA[Supplier-00000002886 Supplier-00000002886]]>
+    </line>
+    <line>
+      <![CDATA[No of rows in customer sheet::6]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000002077 Customer-00000002077]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000002078 Customer-00000002078]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000002079 Customer-00000002079]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000002080 Customer-00000002080]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000002081 Customer-00000002081]]>
+    </line>
+    <line>
+      <![CDATA[Customer-00000002082 Customer-00000002082]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-18T11:46:45 IST" name="Default suite" finished-at="2025-08-18T11:49:01 IST" duration-ms="135439">
+    <groups>
+    </groups>
+    <test started-at="2025-08-18T11:46:45 IST" name="Default test" finished-at="2025-08-18T11:49:01 IST" duration-ms="135439">
+      <class name="driverFactory.AppTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFactory.AppTest@2b71e916]" started-at="2025-08-18T11:46:45 IST" name="setUp" finished-at="2025-08-18T11:46:51 IST" duration-ms="5930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifySupplier()[pri:0, instance:driverFactory.AppTest@2b71e916]" started-at="2025-08-18T11:46:51 IST" name="verifySupplier" finished-at="2025-08-18T11:47:55 IST" duration-ms="63638" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows are ::6]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002881 Supplier-00000002881]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002882 Supplier-00000002882]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002883 Supplier-00000002883]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002884 Supplier-00000002884]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002885 Supplier-00000002885]]>
+            </line>
+            <line>
+              <![CDATA[Supplier-00000002886 Supplier-00000002886]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifySupplier -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:driverFactory.AppTest@2b71e916]" started-at="2025-08-18T11:47:55 IST" name="tearDown" finished-at="2025-08-18T11:47:55 IST" duration-ms="808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:driverFactory.AppTest@2b71e916]" started-at="2025-08-18T11:47:55 IST" name="setUp" finished-at="2025-08-18T11:47:59 IST" duration-ms="3113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validateCustomer()[pri:1, instance:driverFactory.AppTest@2b71e916]" started-at="2025-08-18T11:47:59 IST" name="validateCustomer" finished-at="2025-08-18T11:49:00 IST" duration-ms="61241" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in customer sheet::6]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000002077 Customer-00000002077]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000002078 Customer-00000002078]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000002079 Customer-00000002079]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000002080 Customer-00000002080]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000002081 Customer-00000002081]]>
+            </line>
+            <line>
+              <![CDATA[Customer-00000002082 Customer-00000002082]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- validateCustomer -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:driverFactory.AppTest@2b71e916]" started-at="2025-08-18T11:49:00 IST" name="tearDown" finished-at="2025-08-18T11:49:01 IST" duration-ms="658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- driverFactory.AppTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
